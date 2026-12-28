@@ -1,0 +1,19 @@
+# Derleme dosyalari
+out/
+*.class
+
+# IntelliJ IDEA dosyalari
+.idea/
+*.iml
+
+# Log dosyalari
+*.log
+
+# Isletim sistemi dosyalari
+.DS_Store
+Thumbs.db
+
+# Ortam degiskenleri
+.env
+README.txt
+BMT-209_Proje_Gereksinimler_ve_Kurallar.pdf

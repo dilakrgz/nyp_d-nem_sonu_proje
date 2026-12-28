@@ -1,0 +1,9 @@
+# TUR;ID;BASLIK;YAZAR;YAYINEVI;YIL;SAYFA;ISBN;DURUM;EKLENME;[DERS;SINIF;BASKI;CEVAP_ANAHTARI]
+BOOK;1000;Suç ve Ceza;Fyodor Dostoyevski;İş Bankası Kültür;1866;687;9789754589023;MUSAIT;2026-12-01
+BOOK;1001;Kürk Mantolu Madonna;Sabahattin Ali;Yapı Kredi;1943;160;9789753638029;ODUNCTE;2026-12-01
+BOOK;1002;Simyacı;Paulo Coelho;Can Yayınları;1988;184;9789750726439;MUSAIT;2026-12-01
+BOOK;1003;Saatleri Ayarlama Enstitüsü;Ahmet Hamdi Tanpınar;Dergah Yayınları;1961;382;9789759955762;MUSAIT;2026-12-01
+BOOK;1004;1984;George Orwell;Can Yayınları;1949;352;9789750718533;MUSAIT;2026-12-01
+TEXTBOOK;1005;Java ile Nesne Yönelimli Programlama;Paul Deitel;Pearson;2021;890;9780134743356;ODUNCTE;2026-12-01;Bilgisayar Mühendisliği;12;11;true
+TEXTBOOK;1006;Ayrık Matematik ve Uygulamaları;Kenneth Rosen;Palme Yayınevi;2019;950;9780073383095;MUSAIT;2026-12-01;Matematik;11;8;true
+TEXTBOOK;1007;Veri Yapıları ve Algoritmalar;Rifat Çölkesen;Papatya Yayıncılık;2020;420;9789756797082;MUSAIT;2026-12-01;Bilgisayar Mühendisliği;12;6;false
